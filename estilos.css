@@ -1,0 +1,208 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0b0b0b;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 30px 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 440px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.logo {
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.botones {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.botones a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 24px;
+    border-radius: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    background-color: transparent;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.05rem;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+    transition: all 0.2s ease;
+}
+
+.botones a:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+    transform: scale(1.02);
+}
+
+.botones img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.botones a::after {
+    content: "〉";
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+
+.separador {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 15px 0 5px 0;
+}
+
+.linea {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+}
+
+.icono-tijera {
+    font-size: 1.2rem;
+    opacity: 0.8;
+}
+
+.seccion-barberos {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.btn-barberos {
+    width: 100%;
+    padding: 16px 24px;
+    border-radius: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    background-color: #121212;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.btn-barberos span {
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+}
+
+/* Grilla 2x2 cuando se abre la galería */
+.galeria {
+    display: none;
+    width: 100%;
+    margin-top: 24px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.galeria.abierta {
+    display: grid;
+}
+
+.marco-foto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    text-align: center;
+}
+
+.marco-foto img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.7);
+    object-fit: cover;
+    margin-bottom: 4px;
+    transition: transform 0.3s ease;
+}
+
+.marco-foto:hover img {
+    transform: scale(1.05);
+}
+
+.nombre-barbero {
+    font-size: 0.9rem;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+
+
+/* Botón Descripción de cada barbero */
+.btn-desc {
+    margin-top: 4px;
+    padding: 6px 14px;
+    border-radius: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    background-color: transparent;
+    color: #ffffff;
+    font-size: 0.72rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-desc:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Caja desplegable con descripción y redes */
+.detalle-barbero {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 4px;
+    padding: 10px;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.04);
+    font-size: 0.78rem;
+    line-height: 1.35;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.detalle-barbero.visible {
+    display: flex;
+}
+
+.detalle-barbero a {
+    color: #ffffff;
+    font-size: 0.75rem;
+    text-decoration: underline;
+}
